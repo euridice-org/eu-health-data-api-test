@@ -1,0 +1,24 @@
+Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	translate	generate1	generate2	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
+/fsh-generated/resources/ImplementationGuide-hl7.fhir.eu.health-data-api.test.json	8890	-	0	0	0	0	0	0	4	39	0	0	0	0	0	0	0	1	0	0	0	56	44	0	0	0	1	0	0
+fsh-generated/resources/Binary-eu-api-document-access-provider-gherkin-script.json	207	19	0	0	2	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	12	9	0	0	0	0	0	0
+fsh-generated/resources/Binary-eu-api-document-consumer-gherkin-script.json	193	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	9	5	0	0	0	0	0	0
+fsh-generated/resources/Binary-eu-api-document-publisher-access-provider-gherkin-script.json	227	4	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	10	8	0	0	0	0	0	0
+fsh-generated/resources/Binary-eu-api-document-publisher-gherkin-script.json	195	3	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	8	8	0	0	0	0	0	0
+fsh-generated/resources/Binary-eu-api-resource-access-provider-gherkin-script.json	207	4	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	10	11	0	0	0	0	0	0
+fsh-generated/resources/Binary-eu-api-resource-consumer-gherkin-script.json	193	2	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	14	0	0	0	0	0	0
+fsh-generated/resources/TestPlan-eu-api-document-access-provider-tests.json	19631	3	0	0	0	0	0	0	1	564	0	0	1	0	0	0	0	0	0	0	0	20	43	0	0	0	1	0	0
+fsh-generated/resources/TestPlan-eu-api-document-consumer-tests.json	9655	2	0	0	0	0	0	0	1	88	0	0	0	0	0	0	0	0	0	0	0	14	19	0	0	0	0	0	0
+fsh-generated/resources/TestPlan-eu-api-document-publisher-access-provider-tests.json	15848	2	0	0	0	0	0	0	1	90	0	0	0	0	0	0	0	0	0	0	0	18	22	0	0	0	2	0	0
+fsh-generated/resources/TestPlan-eu-api-document-publisher-tests.json	10738	1	0	0	0	0	0	0	1	88	0	0	0	0	0	0	0	0	0	0	0	14	18	0	0	0	1	0	0
+fsh-generated/resources/TestPlan-eu-api-resource-access-provider-tests.json	29681	3	0	0	0	0	0	0	2	90	0	0	0	0	0	0	0	1	0	0	0	23	26	0	0	0	0	0	1
+fsh-generated/resources/TestPlan-eu-api-resource-consumer-tests.json	10078	2	0	0	0	0	0	0	1	88	0	0	0	0	0	0	0	0	0	0	0	14	16	0	0	0	1	0	0
+/fsh-generated/includes/fsh-link-references.md	1171	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/fsh-generated/includes/menu.xml	1262	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/data/features.yml	5	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/testing.md	23291	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	5	0	0	0	0	0	0
+/input/pagecontent/index.md	3600	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/changes.xml	635	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	23	0	0	0	0	0	0
+/input/pagecontent/process.md	5682	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/downloads.xml	1287	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	16	0	0	0	0	0	0
+/temp/pages/_includes/artifacts.xml	216	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	0	0	0	0	0	0
+/temp/pages/_includes/fragment-artifacts-table.html	4240	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	0	0	0	0	0	0	0
